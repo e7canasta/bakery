@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Project specific - Generated outputs
+exports/
+results/
+videos/
+
+# Model files
+*.pt
+*.onnx
+*.xml
+*.bin
+
+# Video files
+*.mp4
+*.avi
+
+
+result_*/
+
+results/
+calibration_data/preprocessed_320/*
+calibration_data/

@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "8809755db7990a16",
+    "type": "split",
+    "children": [
+      {
+        "id": "cfef99eacda2c0d3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "aa20a8527ecb85b5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "keypoints_supervision_annotators.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "keypoints_supervision_annotators"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bcd6647d5d336a1e",
+    "type": "split",
+    "children": [
+      {
+        "id": "638dab0671c8411c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c2b37895301f14ea",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3e91a6c6fa95e796",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "cc94d8a724697946",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8995c7ffa5be8dc9",
+    "type": "split",
+    "children": [
+      {
+        "id": "db30a5c2859d05b7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fcc8f8ed21b4b1e1",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "TALK.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for TALK"
+            }
+          },
+          {
+            "id": "d326c7ed6b42ac07",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "TALK.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from TALK"
+            }
+          },
+          {
+            "id": "bb13b10b00ef52fb",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "133e8ad9de9a6a10",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "TALK.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of TALK"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "aa20a8527ecb85b5",
+  "lastOpenFiles": [
+    "inference_fp16_segmentation_sv_lens_single_translucent_with_pose_pixel_blur.py",
+    "inference_fp16_segmentation_sv_lens_single_translucent_with_pose.py.tmp.50225.1761849053919",
+    "inference_fp16_segmentation_sv_lens_single_translucent_with_pose.py.tmp.50225.1761849031209",
+    "inference_fp16_segmentation_sv_lens_single_translucent_with_pose.py.tmp.50225.1761848830271",
+    "inference_fp16_segmentation_sv_lens_single_translucent_with_pose.py.tmp.50225.1761848818598",
+    "inference_fp16_segmentation_sv_lens_single_translucent_with_pose.py.tmp.50225.1761848803970",
+    "inference_fp16_segmentation_sv_lens_single_translucent_with_pose.py.tmp.50225.1761848792896",
+    "inference_fp16_segmentation_sv_lens_single_translucent_with_pose.py.tmp.50225.1761848783184",
+    "inference_fp16_segmentation_sv_lens_single_translucent_with_pose.py.tmp.50225.1761848776305",
+    "inference_fp16_segmentation_sv_lens_single_translucent_with_pose.py.tmp.50225.1761848754084",
+    "inference_fp16_segmentation_sv_lens_single_translucent_with_pose.py.tmp.50225.1761848738417",
+    "supervision_keypoints.md",
+    "keypoints_supervision_core.md",
+    "keypoints_supervision_annotators.md",
+    "Untitled 1.md",
+    "calibration_data/raw/frame_0276.jpg",
+    "calibration_data/raw/frame_0275.jpg",
+    "calibration_data/raw/frame_0274.jpg",
+    "calibration_data/raw/frame_0273.jpg",
+    "calibration_data/raw/frame_0272.jpg",
+    "calibration_data/raw/frame_0271.jpg",
+    "calibration_data/raw/frame_0270.jpg",
+    "calibration_data/raw/frame_0269.jpg",
+    "calibration_data/raw/frame_0268.jpg",
+    "calibration_data/raw/frame_0267.jpg",
+    "Untitled.md",
+    "**iGPU de un i7 (GPU de Intel)**.md",
+    "TALK.md",
+    "README.md"
+  ]
+}
